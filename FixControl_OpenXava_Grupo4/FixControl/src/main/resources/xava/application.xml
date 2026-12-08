@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE application SYSTEM "dtds/application.dtd">
+<application name="fixcontrol">
+    <default-module><controller name="Typical"/></default-module>
+    <module name="EventoAuditoria"><model name="EventoAuditoria"/><controller name="Print"/></module>
+</application>
